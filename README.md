@@ -1,52 +1,99 @@
-
 # IPL Match Analyzer
 
 ## Project Description
-IPL Match Analyzer is a Python-based data analysis project
-that analyzes Indian Premier League (IPL) match data.
 
-It uses Pandas, NumPy and Matplotlib to analyze team
-performance, toss results, venues, players and match records.
+IPL Match Analyzer is a Python-based data analysis project that analyzes Indian Premier League (IPL) match data.
+
+The project uses Pandas, NumPy and Matplotlib to explore match statistics, team performance, toss results, venues, player awards and head-to-head records through an interactive menu-driven program.
 
 ## Features
-1. Dataset Overview
-2. Team Performance Analysis
-3. Toss Analysis
-4. Venue Analysis
-5. Top Player of the Match Winners
-6. Head-to-Head Team Comparison
-7. Data Visualization
-8. Save Analysis Report
+
+1. **Dataset Overview** – View dataset information, columns, data types and missing values.
+2. **Team Performance** – Analyze matches played, matches won and winning percentages for each team.
+3. **Toss Analysis** – Analyze whether winning the toss leads to winning the match.
+4. **Venue Analysis** – Compare match-winning results when batting first and fielding first.
+5. **Top Player of the Match Winners** – Display players with the most Player of the Match awards.
+6. **Head-to-Head Analysis** – Compare the match records of two selected teams.
+7. **Data Visualization** – Generate bar charts, pie charts and line charts.
+8. **Save Report** – Generate and save the analysis report in a text file named `THP1.txt`.
 
 ## Technologies Used
+
 - Python
 - Pandas
 - NumPy
 - Matplotlib
 - Google Colab
 
-## Project Files
-- main.py: Main program and menu system
-- analyzer.py: IPL analysis class and functions
-- matches.csv: IPL match dataset
-- THP1.txt: Generated IPL analysis report
+## Project Structure
 
-## How to Run
+    IPL-Match-Analyzer/
+    │
+    ├── main.py
+    ├── analyzer.py
+    ├── matches.csv
+    ├── THP1.txt
+    └── README.md
 
-1. Download or clone this repository.
-2. Install the required libraries:
+## Python Concepts Used
 
-   pip install pandas numpy matplotlib
+- Classes and Objects
+- User-defined Modules
+- Functions
+- Lists
+- Tuples
+- Dictionaries
+- Loops and Conditional Statements
+- Exception Handling
+- File Handling
 
-3. Keep matches.csv in the same folder as main.py.
-4. Run the program:
+## Data Analysis and Visualization
 
-   python main.py
+The project includes three main visualizations:
 
-## Data Source
-IPL Complete Dataset (2008–2020)
+- **Bar Chart:** Displays the total matches won by each team.
+- **Pie Chart:** Shows whether toss winners also won or lost the match.
+- **Line Chart:** Displays the number of matches played in each IPL season.
 
-Source: https://www.kaggle.com/datasets/patrickb1912/ipl-complete-dataset-20082020
+## Installation and Execution
+
+### 1. Clone the Repository
+
+    git clone https://github.com/Krish-cloud-47/IPL-Match-Analyzer.git
+
+### 2. Open the Project Folder
+
+    cd IPL-Match-Analyzer
+
+### 3. Install Required Libraries
+
+    pip install pandas numpy matplotlib
+
+### 4. Run the Program
+
+    python main.py
+
+**Important:** Keep `matches.csv` in the same directory as `main.py` and `analyzer.py`.
+
+## Dataset
+
+The project uses the IPL Complete Dataset obtained from Kaggle.
+
+**Dataset Source:**
+
+https://www.kaggle.com/datasets/patrickb1912/ipl-complete-dataset-20082020
+
+The dataset contains IPL match information, including teams, venues, toss decisions, match winners, seasons and Player of the Match awards.
 
 ## Author
-Krish Aghara
+
+**Krish Aghara**
+
+GitHub Profile: https://github.com/Krish-cloud-47
+
+**Project Repository:**  
+https://github.com/Krish-cloud-47/IPL-Match-Analyzer
+
+---
+
+*IPL Match Analyzer – Exploring IPL match statistics through Python and data visualization.*
