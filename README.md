@@ -29,7 +29,7 @@ performance, toss results, venues, players and match records.
 - main.py: Main program and menu system
 - analyzer.py: IPL analysis class and functions
 - matches.csv: IPL match dataset
-- THP-1.txt: Generated IPL analysis report
+- THP1.txt: Generated IPL analysis report
 
 ## How to Run
 
