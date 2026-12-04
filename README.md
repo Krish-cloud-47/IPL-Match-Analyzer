@@ -33,7 +33,12 @@ The project uses Pandas, NumPy and Matplotlib to explore match statistics, team 
     ├── analyzer.py
     ├── matches.csv
     ├── THP1.txt
-    └── README.md
+    ├── README.md
+    │
+    └── charts/
+        ├── team_wins.png
+        ├── toss_analysis.png
+        └── season_matches.png
 
 ## Python Concepts Used
 
@@ -49,11 +54,70 @@ The project uses Pandas, NumPy and Matplotlib to explore match statistics, team 
 
 ## Data Analysis and Visualization
 
-The project includes three main visualizations:
+The project generates three visualizations using Matplotlib to understand IPL match statistics.
 
-- **Bar Chart:** Displays the total matches won by each team.
-- **Pie Chart:** Shows whether toss winners also won or lost the match.
-- **Line Chart:** Displays the number of matches played in each IPL season.
+### 1. Bar Chart – Matches Won by Each Team
+
+**Chart:**
+
+![Matches Won by Each Team](charts/team_wins.png)
+
+**Description:**
+
+The bar chart displays the total number of matches won by each IPL team.
+
+- X-axis: IPL team names.
+- Y-axis: Total number of matches won.
+- Each bar represents one team.
+- The height of each bar indicates the number of matches won.
+
+**Explanation and Purpose:**
+
+This chart helps compare the performance of different IPL teams and identify which teams have achieved the highest number of victories.
+
+### 2. Pie Chart – Toss Winner Match Result Analysis
+
+**Chart:**
+
+![Toss Winner Match Result Analysis](charts/toss_analysis.png)
+
+**Description:**
+
+The pie chart represents the match results of teams that won the toss.
+
+It divides matches into two categories:
+
+- **Toss Winner Won:** The team that won the toss also won the match.
+- **Toss Winner Lost:** The team that won the toss lost the match.
+
+Each slice represents the proportion of matches in that category.
+
+**Explanation and Purpose:**
+
+This chart helps understand how often toss winners also win their matches and whether winning the toss is associated with winning the match.
+
+### 3. Line Chart – Matches Played in Each IPL Season
+
+**Chart:**
+
+![Matches Played in Each IPL Season](charts/season_matches.png)
+
+**Description:**
+
+The line chart displays the total number of matches played in each IPL season.
+
+- X-axis: IPL seasons.
+- Y-axis: Number of matches played.
+- Each point represents the number of matches in a particular season.
+- The connecting line shows changes in match counts across seasons.
+
+**Explanation and Purpose:**
+
+This chart helps identify changes in the number of matches played across different IPL seasons and understand how the tournament's match count has changed over time.
+
+### Overall Conclusion
+
+These three visualizations provide different perspectives on IPL match data. The bar chart compares team victories, the pie chart examines toss outcomes, and the line chart shows seasonal match trends. Together, they make IPL match statistics easier to understand and interpret.
 
 ## Installation and Execution
 
@@ -91,7 +155,8 @@ The dataset contains IPL match information, including teams, venues, toss decisi
 
 GitHub Profile: https://github.com/Krish-cloud-47
 
-**Project Repository:**  
+**Project Repository:**
+
 https://github.com/Krish-cloud-47/IPL-Match-Analyzer
 
 ---
