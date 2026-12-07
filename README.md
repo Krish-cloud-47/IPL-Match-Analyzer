@@ -33,6 +33,9 @@ The project provides a menu-driven interface that allows users to explore differ
     ├── analyzer.py
     ├── matches.csv
     ├── THP1.txt
+    ├── team_wins.png
+    ├── toss_analysis.png
+    ├── season_matches.png
     └── README.md
 
 ### File Description
@@ -41,6 +44,9 @@ The project provides a menu-driven interface that allows users to explore differ
 - **analyzer.py** – Contains the `IPLAnalyzer` class and methods for performing different analyses.
 - **matches.csv** – Dataset containing IPL match information.
 - **THP1.txt** – Generated text file containing the analysis report.
+- **team_wins.png** – Bar chart showing matches won by each team.
+- **toss_analysis.png** – Pie chart showing the match results of toss-winning teams.
+- **season_matches.png** – Line chart showing matches played in each IPL season.
 - **README.md** – Documentation of the project.
 
 ## Python Concepts Used
@@ -60,10 +66,14 @@ The following Python concepts are implemented in this project:
 ## Data Analysis and Visualization
 
 The project includes three main charts to represent IPL match statistics visually.
+The chart images are stored in the main project folder. The image links below use
+relative paths, so GitHub can display them directly when the PNG files are committed
+to the repository with these exact filenames.
+
 
 ### 1. Bar Chart – Matches Won by Each Team
 
-![Matches Won by Each Team](charts/team_wins.png)
+![Matches Won by Each Team](team_wins.png)
 
 **Explanation:**
 
@@ -76,7 +86,7 @@ The project includes three main charts to represent IPL match statistics visuall
 
 ### 2. Pie Chart – Toss Winner Match Result Analysis
 
-![Toss Winner Match Result Analysis](charts/toss_analysis.png)
+![Toss Winner Match Result Analysis](toss_analysis.png)
 
 **Explanation:**
 
@@ -89,7 +99,7 @@ The project includes three main charts to represent IPL match statistics visuall
 
 ### 3. Line Chart – Matches Played in Each IPL Season
 
-![Matches Played in Each IPL Season](charts/season_matches.png)
+![Matches Played in Each IPL Season](season_matches.png)
 
 **Explanation:**
 
